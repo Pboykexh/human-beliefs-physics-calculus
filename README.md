@@ -1,10 +1,10 @@
-# C — Process
+# Human Beliefs, Physics, and Calculus
 
 Project workspace by [Pboykexh](https://github.com/Pboykexh), Web3 Data Analyst and Content Creator based in Port Harcourt.
 
 ## Overview
 
-This repository is reserved for the **C process** project. It is currently in its initial setup phase, with documentation and project materials to be added as the work develops.
+This repository explores **human beliefs, physics, and calculus**. It is currently in its initial setup phase, with documentation and project materials to be added as the work develops.
 
 ## Status
 
